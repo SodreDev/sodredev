@@ -1,184 +1,79 @@
-<!--
-  ============================================================
-  README DE PERFIL — Sodré (SodreDev)
-  Repositório com o MESMO nome do usuário do GitHub.
-  Arquivos na raiz: README.md, banner.svg, terminal.svg
-  Onde você edita depois está marcado com  <!-- EDITE -->
-  ============================================================
--->
-
 <div align="center">
-  <img src="./banner.svg" alt="Sodré — Backend · Systems · Real-time Engineer" width="100%">
+  <a href="https://sodre.page">
+    <img src="./banner.svg" alt="Arthur Sodré — from idea to product — sodre.page" width="100%">
+  </a>
+
+  <h2>🌐 <a href="https://sodre.page">sodre.page</a></h2>
+  <p><b>Projects, screenshots and contact</b> · Projetos, telas e contato</p>
 </div>
 
-<br>
+## Who is Arthur Sodré
 
-<table border="0" cellspacing="0" cellpadding="0">
-<tr>
-<td width="44%" valign="top">
+**From idea to product.**
 
-<h2>&gt; Sodré<code>_</code></h2>
-<h3>Backend · Systems · Real-time Engineer</h3>
+I'm **Arthur Sodré**, from Brazil, and I sign my work as **Sodré**. I create software, make marketing videos, come up with product ideas and want to build a business of my own — the thread through all of it is taking something from idea to product.
 
-<p>Projeto sistemas do zero e faço eles chegarem ao usuário.<br>
-Redes, tempo real e segurança são onde eu moro.</p>
+On the technical side, I settle the architecture before writing code, use AI agents to speed up the implementation, and review and test what ships. **Open to international roles.**
 
-<p>
-🧩&nbsp; <b>arquitetura</b> e decisões técnicas são minhas<br>
-🔌&nbsp; P2P · WebRTC · WebSocket · streaming em tempo real<br>
-🔐&nbsp; criptografia E2E (ECDSA/ECDH) · superfície de ataque<br>
-⚙️&nbsp; C++ de baixo nível · Python · empacotamento multiplataforma
-</p>
+## Quem é Arthur Sodré
 
-<p>
-<a href="https://github.com/SodreDev?tab=repositories">
-  <img src="https://img.shields.io/badge/Ver_projetos-2ec4ff?style=for-the-badge&logo=github&logoColor=0a0e15" alt="Ver projetos">
-</a>
-</p>
+**Da ideia ao produto.**
 
-</td>
-<td width="56%" valign="top" align="center">
+Sou **Arthur Sodré**, do Brasil, e assino meu trabalho como **Sodré**. Crio software, faço vídeos de marketing, tenho ideias de produto e quero empreender — o fio que liga tudo é levar algo da ideia até o produto.
 
-<img src="./terminal.svg" alt="sodre@dev — Backend · Systems · Real-time" width="100%">
+Na parte técnica, defino a arquitetura antes de escrever código, uso agentes de IA para acelerar a implementação, e reviso e testo o que vai para o ar. **Aberto a vagas no exterior.**
 
-</td>
-</tr>
-</table>
+## Numbers · Números
 
-<!-- ======================= COMO EU TRABALHO ======================= -->
-> 🇧🇷 **Eu desenho a arquitetura, tomo os tradeoffs e faço o debug.** Uso IA como ferramenta — para
-> acelerar a implementação e para me aprofundar rápido em domínios novos — mas o design do sistema e as
-> decisões difíceis são minhas. A diferença aparece na hora de manter e depurar: os bugs que eu caço são
-> os que só aparecem para quem entende o sistema de ponta a ponta (um *stream* que reinicia sozinho no
-> Safari por causa de `Range`, uma separação de áudio comendo CPU no modo errado, uma race entre dois
-> canais). Ferramenta boa acelera quem já sabe para onde está indo.
->
-> 🇺🇸 **I own the architecture, the tradeoffs, and the debugging.** I use AI as a tool — to move faster on
-> implementation and to ramp up quickly on unfamiliar domains — but the system design and the hard calls
-> are mine. It shows when things break: the bugs I catch are the ones you only find when you understand
-> the system end to end. Good tools speed up someone who already knows where they're going.
-
-<br>
-
-<!-- ======================= PROJETOS ======================= -->
-## 🚀 Projetos · Selected work
-
-<table border="0">
-<tr>
-<td width="50%" valign="top">
-
-### 🎵 [Remix Player](https://github.com/SodreDev/Remix-Linux)
-`C++` · `raylib` · `miniaudio` · `redes`
-
-Player de música multiplataforma. O interessante está por baixo: um **servidor HTTP embarcado** que
-transforma o PC em fonte para o celular pelo navegador — com **streaming por `Range`/seek** (mapeando byte
-para tempo no `ffmpeg`), pareamento por QR e autorização por aparelho. Fiz o **hardening**: proteção contra
-**DNS rebinding** e **SSRF**, rate-limiting e injeção de argumento. O bot de Discord fala o **IPC na mão**
-(protocolo binário, sem biblioteca).
-
-<sub>🌐 servidor + streaming em tempo real · 🔐 superfície de ataque tratada · 🧩 núcleo em C++, um translation unit</sub>
-
-</td>
-<td width="50%" valign="top">
-
-### 🕸️ Concord &nbsp;<sub>`repo privado`</sub>
-`WebRTC` · `Web Crypto` · `P2P`
-
-Chat/chamada **P2P sem servidor, num arquivo HTML só** — navegador a navegador. Identidade é um par de
-chaves **ECDSA P-256** (o `nodeId` é o hash da pública), amigos com **key-pinning (TOFU)**, DM cifrada com
-**ECDH ponta a ponta**. O reencontro depois de fechar a aba usa um mural público **cifrado e assinado**,
-com o tópico derivado da chave do círculo e **rodando todo dia** — o mural nunca lê nada. Inclui voz, vídeo
-e **transmissão de tela**.
-
-<sub>🔑 identidade por chave, sem conta · 🛡️ rendezvous que preserva privacidade · 📡 mesh que se refaz sozinha</sub>
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### 🤖 [J.A.R.V.I.S](https://github.com/SodreDev/jarvis-releases)
-`Python` · `Multi-LLM` · `Windows`
-
-Assistente de IA para desktop por voz, texto ou gestos. **Orquestra vários LLMs** (OpenAI, Groq, Gemini)
-sobre um conjunto grande de ferramentas — controle do sistema, automação, mídia — com **memória
-persistente**, motor proativo e **auto-atualização** versionada.
-
-<sub>🧠 orquestração de agentes · 🔁 troca de modelo em tempo real · 📦 releases assinadas</sub>
-
-</td>
-<td width="50%" valign="top">
-
-### 🧭 Como eu construo
-`método`
-
-Arquitetura no papel primeiro. Divido o sistema em camadas com fronteiras claras, decido os tradeoffs,
-e só então implemento — usando IA para acelerar o código e pesquisar o que eu ainda não domino. Depois
-**testo de verdade** (builds reais, casos de borda) e **depuro entendendo o sistema**, não por tentativa e
-erro.
-
-<sub>📐 design → build → teste real → debug de causa raiz</sub>
-
-</td>
-</tr>
-</table>
-
-<br>
-
-<!-- ======================= STACK ======================= -->
-## 🧰 Stack
+Computed from my repositories, private ones included. · Calculados dos meus repositórios, incluindo os privados.
 
 <div align="center">
+  <img src="./stats.svg" alt="Contributions, commits and languages over the last 12 months, aggregated" width="100%">
+</div>
 
-![C++](https://img.shields.io/badge/C++-2ec4ff?style=for-the-badge&logo=cplusplus&logoColor=0a0e15)
-![Python](https://img.shields.io/badge/Python-2ec4ff?style=for-the-badge&logo=python&logoColor=0a0e15)
+## Public projects · Projetos públicos
+
+### 🎵 [Remix Player](https://github.com/SodreDev/Remix-Linux) — `C++` `raylib` `miniaudio`
+
+Music player for Linux: local library, playlists, synced lyrics and a **Host mode** that serves your library to your phone through a built-in HTTP server, with seek support, QR/PIN pairing, per-device authorization and DNS rebinding protection.
+
+*Player de música para Linux, com biblioteca, playlists, letras sincronizadas e um modo Host para ouvir no celular, com pareamento por QR/PIN e autorização por aparelho.*
+
+### 🤖 [J.A.R.V.I.S](https://github.com/SodreDev/jarvis-releases) — `Python` `Windows`
+
+Desktop AI assistant driven by voice, text or gestures, with several LLM providers (OpenAI, Groq, Gemini), persistent memory and versioned releases.
+
+*Assistente de IA para desktop por voz, texto ou gestos, com vários provedores de LLM, memória persistente e versões publicadas.*
+
+More of what I build, with screenshots · Mais projetos, com telas: **[sodre.page](https://sodre.page)**
+
+## Stack
+
+![Rust](https://img.shields.io/badge/Rust-2ec4ff?style=for-the-badge&logo=rust&logoColor=0a0e15)
+![TypeScript](https://img.shields.io/badge/TypeScript-2ec4ff?style=for-the-badge&logo=typescript&logoColor=0a0e15)
 ![JavaScript](https://img.shields.io/badge/JavaScript-2ec4ff?style=for-the-badge&logo=javascript&logoColor=0a0e15)
-![Lua](https://img.shields.io/badge/Roblox_%2F_Luau-2ec4ff?style=for-the-badge&logo=robloxstudio&logoColor=0a0e15)
+![Java](https://img.shields.io/badge/Java-2ec4ff?style=for-the-badge&logo=openjdk&logoColor=0a0e15)
+![Spring Boot](https://img.shields.io/badge/Spring_Boot-2ec4ff?style=for-the-badge&logo=springboot&logoColor=0a0e15)
+![Python](https://img.shields.io/badge/Python-2ec4ff?style=for-the-badge&logo=python&logoColor=0a0e15)
+![C++](https://img.shields.io/badge/C++-2ec4ff?style=for-the-badge&logo=cplusplus&logoColor=0a0e15)
 <br>
-![WebRTC](https://img.shields.io/badge/WebRTC_%2F_P2P-3ad67f?style=for-the-badge&logo=webrtc&logoColor=0a0e15)
-![WebSocket](https://img.shields.io/badge/WebSocket-3ad67f?style=for-the-badge&logo=socketdotio&logoColor=0a0e15)
-![Crypto](https://img.shields.io/badge/Cripto_E2E-3ad67f?style=for-the-badge&logo=letsencrypt&logoColor=0a0e15)
-![Security](https://img.shields.io/badge/Segurança-3ad67f?style=for-the-badge&logo=hackthebox&logoColor=0a0e15)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-3ad67f?style=for-the-badge&logo=postgresql&logoColor=0a0e15)
+![Docker](https://img.shields.io/badge/Docker-3ad67f?style=for-the-badge&logo=docker&logoColor=0a0e15)
+![nginx](https://img.shields.io/badge/nginx-3ad67f?style=for-the-badge&logo=nginx&logoColor=0a0e15)
+![Linux](https://img.shields.io/badge/Linux-3ad67f?style=for-the-badge&logo=linux&logoColor=0a0e15)
+![Cloudflare](https://img.shields.io/badge/Cloudflare-3ad67f?style=for-the-badge&logo=cloudflare&logoColor=0a0e15)
 
-</div>
+## How I work · Como eu trabalho
 
-<details>
-<summary><b>💪 O que eu faço bem · What I do well</b></summary>
-<br>
-
-- **Sistemas & backend** — C++ de baixo nível (raylib/miniaudio), servidores embarcados, streaming em tempo real, concorrência (evitar deadlock em pipes/threads), empacotamento `.rpm`/`.deb`/AppImage e auto-update.
-- **Redes** — P2P e WebRTC (mesh que se refaz sozinha), WebSocket, protocolos binários escritos à mão, HTTP com `Range`/seek.
-- **Segurança** — criptografia ponta a ponta (ECDSA/ECDH), key-pinning (TOFU), tratamento de superfície de ataque (DNS rebinding, SSRF, injeção de argumento, rate-limiting).
-- **Método com IA** — arquitetura e tradeoffs meus; IA para acelerar implementação e pesquisar domínios novos; debug por entendimento do sistema, não por tentativa e erro.
-- **Ainda aprendendo** — sempre tem coisa nova pra dominar, e eu gosto disso.
-
-</details>
-
-<details>
-<summary><b>📊 GitHub stats</b></summary>
-<br>
+1. **Plan** — architecture and environment first. *Arquitetura e ambiente primeiro.*
+2. **AI accelerates** — it implements what I decided. *A IA implementa o que eu decidi.*
+3. **Review and test** — nothing ships on trust. *Nada vai para o ar sem revisão e teste.*
 
 <div align="center">
-<img height="165" alt="stats" src="https://github-readme-stats.vercel.app/api?username=SodreDev&show_icons=true&hide_border=true&bg_color=0a0e15&title_color=2ec4ff&icon_color=3ad67f&text_color=cdd9e5">
-<img height="165" alt="top langs" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SodreDev&layout=compact&hide_border=true&bg_color=0a0e15&title_color=2ec4ff&text_color=cdd9e5&langs_count=6">
+  <img src="./terminal.svg" alt="Animated terminal illustration" width="420">
 </div>
 
-</details>
+## Contact · Contato
 
-<details>
-<summary><b>📫 Contato · Contact</b></summary>
-<br>
-
-- 💬 **GitHub** — abra uma issue ou me siga: **[@SodreDev](https://github.com/SodreDev)**
-<!-- EDITE (opcional): adicione só canais PROFISSIONAIS. Ex.:
-- ✉️ **E-mail** — sodre.dev@exemplo.com  (crie um só para isso, não o pessoal)
-- 💼 **LinkedIn** — https://linkedin.com/in/...
--->
-
-</details>
-
-<br>
-
-<div align="center">
-<sub><code>&gt;</code> primeiro a arquitetura, depois o código <code>_</code></sub>
-</div>
+- 🌐 **[sodre.page](https://sodre.page)** — hiring or a project? Start here. · Vaga ou projeto? Comece por aqui.
+- 💻 **[GitHub @SodreDev](https://github.com/SodreDev)**

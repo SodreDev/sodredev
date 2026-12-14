@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 250" width="1000" height="250" font-family="'DejaVu Sans Mono','Courier New',monospace" data-contributions="2717" data-commits="2264" data-private="2192" data-bytes="44527782" data-languages="JavaScript:28.8,Rust:28.7,Java:16.7,TypeScript:9.7,Python:8.2,C++:3.1,Other:4.8">
+<title>Last 12 months: 2717 contributions, 2264 commits</title>
+<rect x="4" y="4" width="992" height="242" rx="14" fill="#0a0e15" stroke="#2ec4ff" stroke-width="1.4"/>
+<text x="40" y="36" font-size="14" fill="#3ad67f">$ <tspan fill="#cdd9e5">stats --last-12-months</tspan></text>
+<text x="40" y="90" font-size="40" font-weight="bold" fill="#eaf6ff">2,717</text>
+<text x="40" y="112" font-size="13" fill="#5f89ad">contributions</text>
+<text x="380" y="90" font-size="40" font-weight="bold" fill="#eaf6ff">2,264</text>
+<text x="380" y="112" font-size="13" fill="#5f89ad">commits</text>
+<text x="680" y="90" font-size="40" font-weight="bold" fill="#eaf6ff">2,192</text>
+<text x="680" y="112" font-size="13" fill="#5f89ad">commits in private repos</text>
+<clipPath id="bar"><rect x="40" y="134" width="920" height="14" rx="7"/></clipPath><g clip-path="url(#bar)">
+<rect x="40.0" y="134" width="265.5" height="14" fill="#2ec4ff"/>
+<rect x="305.0" y="134" width="264.5" height="14" fill="#3ad67f"/>
+<rect x="569.0" y="134" width="154.1" height="14" fill="#f2c14e"/>
+<rect x="722.6" y="134" width="89.7" height="14" fill="#ff7a85"/>
+<rect x="811.9" y="134" width="75.9" height="14" fill="#b18cff"/>
+<rect x="887.3" y="134" width="29.0" height="14" fill="#4fe0d0"/>
+<rect x="915.8" y="134" width="44.7" height="14" fill="#5f6f82"/>
+</g>
+<circle cx="45" cy="171" r="5" fill="#2ec4ff"/>
+<text x="58" y="176" font-size="13" fill="#cdd9e5">JavaScript 28.8%</text>
+<circle cx="277" cy="171" r="5" fill="#3ad67f"/>
+<text x="290" y="176" font-size="13" fill="#cdd9e5">Rust 28.7%</text>
+<circle cx="509" cy="171" r="5" fill="#f2c14e"/>
+<text x="522" y="176" font-size="13" fill="#cdd9e5">Java 16.7%</text>
+<circle cx="741" cy="171" r="5" fill="#ff7a85"/>
+<text x="754" y="176" font-size="13" fill="#cdd9e5">TypeScript 9.7%</text>
+<circle cx="45" cy="193" r="5" fill="#b18cff"/>
+<text x="58" y="198" font-size="13" fill="#cdd9e5">Python 8.2%</text>
+<circle cx="277" cy="193" r="5" fill="#4fe0d0"/>
+<text x="290" y="198" font-size="13" fill="#cdd9e5">C++ 3.1%</text>
+<circle cx="509" cy="193" r="5" fill="#5f6f82"/>
+<text x="522" y="198" font-size="13" fill="#cdd9e5">Other 4.8%</text>
+<text x="40" y="230" font-size="11" fill="#5f89ad">commits on default branches · languages by bytes, without markup, vendored or generated files · updated 2026-12-14</text>
+</svg>

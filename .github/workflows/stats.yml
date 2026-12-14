@@ -1,0 +1,33 @@
+name: stats
+
+on:
+  schedule:
+    - cron: "17 6 * * *"
+  workflow_dispatch:
+
+permissions: {}
+
+concurrency:
+  group: stats
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - name: Update stats.json and stats.svg
+        env:
+          STATS_TOKEN: ${{ secrets.STATS_TOKEN }} # optional, only for stats.svg
+          GITHUB_TOKEN: ${{ github.token }}
+        run: |
+          if [ -z "$STATS_TOKEN" ]; then
+            echo "::notice::STATS_TOKEN is not set: only stats.json is updated, stats.svg stays as it is"
+          fi
+          python3 .github/scripts/stats.py
+          if git diff --quiet -- stats.json stats.svg; then exit 0; fi
+          git config user.name "Arthur Sodré"
+          git config user.email "103298328+SodreDev@users.noreply.github.com"
+          git commit -q -m "stats: update numbers" -- stats.json stats.svg
+          git push -q

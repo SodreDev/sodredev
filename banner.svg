@@ -1,4 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 210" width="1000" height="210" font-family="'DejaVu Sans Mono','Courier New',monospace">
+  <title>Arthur Sodré — from idea to product — sodre.page</title>
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
       <stop offset="0" stop-color="#0a0e15"/><stop offset="1" stop-color="#060a10"/>
@@ -33,21 +34,21 @@
     </g>
     <rect class="scan" x="0" y="0" width="1000" height="3" fill="#2ec4ff" opacity="0.12"/>
 
-    <text x="52" y="86" font-size="17" xml:space="preserve"><tspan fill="#2ec4ff">┌──(</tspan><tspan fill="#3ad67f">sodre</tspan><tspan fill="#7a97b5">@</tspan><tspan fill="#3ad67f">dev</tspan><tspan fill="#2ec4ff">)-[</tspan><tspan fill="#cdd9e5">~</tspan><tspan fill="#2ec4ff">]</tspan></text>
-    <text x="52" y="112" font-size="17" xml:space="preserve"><tspan fill="#2ec4ff">└─</tspan><tspan fill="#3ad67f">$</tspan><tspan fill="#cdd9e5"> whoami</tspan></text>
+    <text x="52" y="52" font-size="17" xml:space="preserve"><tspan fill="#2ec4ff">┌──(</tspan><tspan fill="#3ad67f">sodre</tspan><tspan fill="#7a97b5">@</tspan><tspan fill="#3ad67f">dev</tspan><tspan fill="#2ec4ff">)-[</tspan><tspan fill="#cdd9e5">~</tspan><tspan fill="#2ec4ff">]</tspan></text>
+    <text x="52" y="76" font-size="17" xml:space="preserve"><tspan fill="#2ec4ff">└─</tspan><tspan fill="#3ad67f">$</tspan><tspan fill="#cdd9e5"> whoami</tspan></text>
 
-    <text x="50" y="164" font-size="52" font-weight="bold" fill="#eaf6ff" filter="url(#glow)">Sodré</text>
-    <text x="272" y="164" font-size="21" fill="#2ec4ff" filter="url(#glow)">// Backend · Systems · Real-time</text>
+    <text x="50" y="134" font-size="50" font-weight="bold" fill="#eaf6ff" filter="url(#glow)">Arthur Sodré</text>
+    <text x="52" y="162" font-size="19" fill="#2ec4ff" filter="url(#glow)">From idea to product · Da ideia ao produto</text>
 
-    <text x="52" y="192" font-size="13.5" fill="#5f89ad">P2P &amp; WebRTC · end-to-end crypto · security-hardened C++ / Python</text>
+    <text x="52" y="190" font-size="13.5" fill="#5f89ad">Rust · TypeScript · Java/Spring Boot · Python · C++</text>
 
     <g font-size="13">
-      <text x="702" y="64" fill="#5f89ad">focus</text><text x="812" y="64" fill="#cdd9e5">systems · security</text>
-      <text x="702" y="88" fill="#5f89ad">building</text><text x="812" y="88" fill="#cdd9e5">Remix · Concord</text>
-      <text x="702" y="112" fill="#5f89ad">stack</text><text x="812" y="112" fill="#cdd9e5">C++ · Python · JS</text>
-      <text x="702" y="136" fill="#5f89ad">net</text><text x="812" y="136" fill="#cdd9e5">P2P · E2E · WebRTC</text>
+      <text x="660" y="52" fill="#5f89ad">creates</text><text x="748" y="52" fill="#cdd9e5">software · videos</text>
+      <text x="660" y="76" fill="#5f89ad">has</text><text x="748" y="76" fill="#cdd9e5">product ideas</text>
+      <text x="660" y="100" fill="#5f89ad">wants</text><text x="748" y="100" fill="#cdd9e5">my own business</text>
+      <text x="660" y="124" fill="#5f89ad">from</text><text x="748" y="124" fill="#cdd9e5">Brazil</text>
     </g>
-    <text x="702" y="170" font-size="14" xml:space="preserve"><tspan fill="#3ad67f">$</tspan><tspan fill="#cdd9e5"> ./architect --then --build</tspan><tspan class="cur" fill="#2ec4ff">▋</tspan></text>
+    <text x="660" y="168" font-size="24" font-weight="bold" xml:space="preserve"><tspan fill="#3ad67f">→ </tspan><tspan fill="#eaf6ff">sodre.page</tspan><tspan class="cur" fill="#2ec4ff">▋</tspan></text>
   </g>
   <rect x="4" y="4" width="992" height="202" rx="14" fill="none" stroke="url(#edge)" stroke-width="1.6" opacity="0.85"/>
 </svg>

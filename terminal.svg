@@ -34,13 +34,13 @@
   <!-- title bar -->
   <path d="M6 18 A12 12 0 0 1 18 6 H562 A12 12 0 0 1 574 18 V40 H6 Z" fill="#0c141e"/>
   <circle cx="26" cy="23" r="6" fill="#ff5f56"/><circle cx="46" cy="23" r="6" fill="#ffbd2e"/><circle cx="66" cy="23" r="6" fill="#27c93f"/>
-  <text x="290" y="27" text-anchor="middle" fill="#5f89ad" font-size="12">root@kali: ~</text>
+  <text x="290" y="27" text-anchor="middle" fill="#5f89ad" font-size="12">sodre@dev: ~</text>
   <line x1="6" y1="40" x2="574" y2="40" stroke="#1c9fe0" stroke-width="1" opacity="0.3"/>
 
   <g clip-path="url(#win)">
-    <!-- Kali prompt -->
-    <text x="22" y="62" font-size="13" xml:space="preserve"><tspan fill="#2ec4ff">┌──(</tspan><tspan fill="#3ad67f">kali</tspan><tspan fill="#7a97b5">@</tspan><tspan fill="#3ad67f">kali</tspan><tspan fill="#2ec4ff">)-[</tspan><tspan fill="#cdd9e5">~</tspan><tspan fill="#2ec4ff">]</tspan></text>
-    <text x="22" y="80" font-size="13" xml:space="preserve"><tspan fill="#2ec4ff">└─</tspan><tspan fill="#3ad67f">$</tspan><tspan fill="#cdd9e5"> ./unleash --dragon --mode=root</tspan></text>
+    <!-- prompt -->
+    <text x="22" y="62" font-size="13" xml:space="preserve"><tspan fill="#2ec4ff">┌──(</tspan><tspan fill="#3ad67f">sodre</tspan><tspan fill="#7a97b5">@</tspan><tspan fill="#3ad67f">dev</tspan><tspan fill="#2ec4ff">)-[</tspan><tspan fill="#cdd9e5">~</tspan><tspan fill="#2ec4ff">]</tspan></text>
+    <text x="22" y="80" font-size="13" xml:space="preserve"><tspan fill="#2ec4ff">└─</tspan><tspan fill="#3ad67f">$</tspan><tspan fill="#cdd9e5"> ./sodre --design --build --test</tspan></text>
 
     <!-- laptop base (trapezoid) -->
     <polygon points="108,352 472,352 512,408 68,408" fill="#0c1826" stroke="#1c9fe0" stroke-width="1.6" filter="url(#glow)"/>
@@ -115,7 +115,7 @@
     </g>
 
     <!-- status line -->
-    <text x="22" y="440" font-size="13" xml:space="preserve"><tspan fill="#7a97b5">[</tspan><tspan fill="#2ec4ff">SYS</tspan><tspan fill="#7a97b5">]</tspan><tspan fill="#cdd9e5"> dragon breached the mainframe </tspan><tspan fill="#3ad67f">root@kali</tspan><tspan fill="#cdd9e5"> </tspan></text>
-    <rect class="cur" x="474" y="430" width="9" height="13" fill="#2ec4ff"/>
+    <text x="22" y="440" font-size="13" xml:space="preserve"><tspan fill="#7a97b5">[</tspan><tspan fill="#2ec4ff">SYS</tspan><tspan fill="#7a97b5">]</tspan><tspan fill="#cdd9e5"> design · build · test · ship </tspan><tspan fill="#3ad67f">sodre.page</tspan></text>
+    <rect class="cur" x="404" y="430" width="9" height="13" fill="#2ec4ff"/>
   </g>
 </svg>
